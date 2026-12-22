@@ -31,12 +31,12 @@
           una técnica fundamental que permite descomponer una señal sonora
           compleja en sus componentes frecuenciales individuales. En el contexto
           de la Seguridad y Salud en el Trabajo, este proceso evalúa cómo se
-          distribuye la energía acústica a lo largo del espectro[cite:
-          1].<br><br>Dado que todo ruido industrial está compuesto por la
-          superposición de múltiples frecuencias[cite: 1], caracterizar este
-          perfil permite a los higienistas identificar los riesgos específicos
-          para la salud auditiva del trabajador y estructurar estrategias de
-          control de ingeniería personalizadas[cite: 1].</p>
+          distribuye la energía acústica a lo largo del espectro.<br><br>Dado
+          que todo ruido industrial está compuesto por la superposición de
+          múltiples frecuencias, caracterizar este perfil permite a los
+          higienistas identificar los riesgos específicos para la salud auditiva
+          del trabajador y estructurar estrategias de control de ingeniería
+          personalizadas.</p>
       </div>
       <!-- RECURSO INTERACTIVO (GENIALLY) -->
       <div class="card border-0 mb-4 rounded-lg overflow-hidden"
@@ -54,9 +54,9 @@
               height="100%" frameborder="0" scrolling="yes"
               allowfullscreen="allowfullscreen"></iframe></div>
           <small class="text-muted font-italic mt-2 d-block"
-            style="font-size: 12px;"> Interactúe con el gráfico para analizar
+            style="font-size: 12px;"> Interactúe con el gráfico para analizar
             los resultados de distribución espectral obtenidos mediante medición
-            dosimétrica[cite: 1]. </small>
+            dosimétrica. </small>
         </div>
       </div>
       <!-- EJEMPLO PRÁCTICO EN ENTORNO LABORAL -->
@@ -74,14 +74,13 @@
             En una planta de producción siderúrgica, los hornos de fundición
             generan ruido de alta frecuencia (aproximadamente <strong>1000 Hz o
               superior</strong>) debido a la combustión continua y al flujo de
-            metal líquido[cite: 1].<br><br>Al tratarse de maquinaria de gran
-            potencia, estas altas frecuencias se combinan con elevados niveles
-            de presión sonora que alcanzan o superan los <strong>90
-              dB</strong>[cite: 1]. La exposición constante a esta combinación
-            crítica (frecuencia agudo-dominante + alta intensidad) incrementa
-            significativamente el riesgo de daño coclear y fatiga auditiva,
-            demandando controles técnicos urgentes y EPP de alta atenuación en
-            agudos[cite: 1].</p>
+            metal líquido.<br><br>Al tratarse de maquinaria de gran potencia,
+            estas altas frecuencias se combinan con elevados niveles de presión
+            sonora que alcanzan o superan los <strong>90 dB</strong>. La
+            exposición constante a esta combinación crítica (frecuencia
+            agudo-dominante + alta intensidad) incrementa significativamente el
+            riesgo de daño coclear y fatiga auditiva, demandando controles
+            técnicos urgentes y EPP de alta atenuación en agudos.</p>
         </div>
       </div>
       <hr style="border-top: 1px solid #e2e8f0; margin: 30px 0;">
@@ -95,7 +94,7 @@
         <p class="mt-3 mb-0 text-muted font-italic" style="font-size: 13px;">
           <strong>Figura 5:</strong> Representación gráfica del espectro de
           frecuencias sonoras y su amplitud en instrumentos de medición
-          higiénica[cite: 1].</p>
+          higiénica.</p>
       </div>
     </div>
     <!-- FOOTER NATIVO DEL MÓDULO -->
